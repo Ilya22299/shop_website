@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles/style.css">
+    <title>Checkout</title>
+</head>
+<body>
+    <div class="checkout-wrapper">
+  <div class="checkout-main">
+    <div class="brand-logo">
+      <img src="your-logo.png" alt="Brand Logo" />
+    </div>
+
+    <section>
+      <h2>Contact Information</h2>
+      <input type="email" placeholder="Email" required />
+    </section>
+
+    <section>
+      <h2>Shipping Address</h2>
+      <input type="text" placeholder="First name" />
+      <input type="text" placeholder="Last name" />
+      <input type="text" placeholder="Address" />
+      <input type="text" placeholder="City" />
+      <input type="text" placeholder="Postcode" />
+      <select>
+        <option>United Kingdom</option>
+      </select>
+    </section>
+
+    <button class="continue-btn">Continue to Shipping</button>
+  </div>
+
+  <div class="checkout-summary">
+    <h3>Your Order</h3>
+    <div class="product">
+      <img src="../images/product_one.png" alt="Product" />
+      <div>
+        <p>Product Name</p>
+        <p>£9.56</p>
+      </div>
+    </div>
+
+    <div class="totals">
+      <p>Subtotal: £9.56</p>
+      <p>Shipping: Free</p>
+      <p><strong>Total: £9.56</strong></p>
+    </div>
+  </div>
+</div>
+<script>
+    document.querySelector(".continue-btn").addEventListener("click", () => {
+  alert("Continue to next step...");
+});
+</script>
+</body>
+</html>
